@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.pyc
+diagnostic.csv
+diagnostic.json
+ssh_auth_log.txt
+results.csv
+results.json
+rule.txt
